@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SyntheticBrew provides AI agent infrastructure for production use cases, offering a no‑code dashboard, multi‑agent orchestration, MCP integration tools, and AI‑driven knowledge graphs. It targets enterprises across customer service, e‑commerce, banking, manufacturing, and SaaS product teams, delivering observability, security, and customizable agent configurations.
+SyntheticBrew provides AI‑powered brewing automation tools that let developers integrate intelligent recipe generation, batch monitoring, and flavor optimization into their applications. The platform offers a secure workspace, customizable agents, and extensive analytics, enabling businesses to streamline beverage production and innovate with machine‑learning‑driven insights.
 
-**Areas:** AI · Infrastructure · Enterprise · Agents · NoCode
+**Areas:** Company · AI · Automation · Brewing · Platform · SaaS
 
 ## SyntheticBrew on APIs.io
 
@@ -74,15 +74,15 @@ Everything profiled for SyntheticBrew is published on APIs.io rather than in thi
 
 ### APIs (3)
 
-- [SyntheticBrew REST API](https://apis.io/apis/syntheticbrew-ai/syntheticbrew-rest-api/) — REST API for integrating SyntheticBrew agents and services
-- [SyntheticBrew getting started API](https://apis.io/apis/syntheticbrew-ai/getting-started-api/) — SyntheticBrew getting started API as documented publicly: 88 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the…
-- [SyntheticBrew integration API](https://apis.io/apis/syntheticbrew-ai/integration-api/) — SyntheticBrew integration API as documented publicly: 6 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the…
+- [SyntheticBrew API](https://apis.io/apis/syntheticbrew-ai/syntheticbrew-api/) — API documented at SyntheticBrew developer reference.
+- [SyntheticBrew getting started API](https://apis.io/apis/syntheticbrew-ai/getting-started-api/) — SyntheticBrew getting started API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own…
+- [SyntheticBrew integration API](https://apis.io/apis/syntheticbrew-ai/integration-api/) — SyntheticBrew integration API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (11)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
@@ -93,10 +93,11 @@ The data models the API reads and writes.
 - [PostApiV1SchemasNameChatRequest](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-api-v1-schemas-name-chat-request/)
 - [PostApiV1SchemasNameChatResponse](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-api-v1-schemas-name-chat-response/)
 - [PostApiV1SessionsRequest](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-api-v1-sessions-request/)
+- [PostApiV1SessionsResponse](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-api-v1-sessions-response/)
 - [PostApiV1TasksRequest](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-api-v1-tasks-request/)
 - [PostApiV1TasksResponse](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-api-v1-tasks-response/)
 - [PostOauthTokenRequest](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-post-oauth-token-request/)
-- [PutApiV1SessionsIdRequest](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-put-api-v1-sessions-id-request/)
+- [PutApiV1SessionsIdResponse](https://apis.io/schemas/syntheticbrew-ai/syntheticbrew-ai-put-api-v1-sessions-id-response/)
 
 #### JSON-LD (1)
 
@@ -117,12 +118,6 @@ Authentication, trust centre, and vulnerability disclosure.
 - [SyntheticBrew Authentication](https://apis.io/security/syntheticbrew-ai/syntheticbrew-ai-authentication/)
 - [SyntheticBrew Domain Security](https://apis.io/security/syntheticbrew-ai/syntheticbrew-ai-domain-security/)
 
-#### OAuth scopes (1)
-
-The permissions the API asks for.
-
-- [SyntheticBrew Scopes](https://apis.io/scopes/syntheticbrew-ai/syntheticbrew-ai-scopes/)
-
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
@@ -135,27 +130,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://syntheticbrew.ai/)
 - [Documentation](https://syntheticbrew.ai/docs/)
-- [Getting started](https://syntheticbrew.ai/docs/getting-started/quick-start/)
+- [Getting started](https://syntheticbrew.ai/docs/getting-started/bootstrap/)
 - [API reference](https://syntheticbrew.ai/docs/getting-started/api-reference/)
 - [Pricing](https://syntheticbrew.ai/pricing/)
+- [Sign up](https://syntheticbrew.ai/register)
 - [Blog](https://syntheticbrew.ai/blog/)
+- [Security](https://syntheticbrew.ai/features/ai-agent-security/)
 - [Terms of service](https://syntheticbrew.ai/terms/)
 - [Privacy policy](https://syntheticbrew.ai/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 55.4** — strong · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 52.4** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.4 |
-| Contract quality | 57.8 |
+| Discoverability | 73.2 |
+| Contract quality | 51.3 |
 | Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 49.3 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 42.9 |
 | Access clarity | 59.1 |
 
-**Agent readiness 41.4** — agent-ready (gated down from agent-native)
+**Agent readiness 42.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,7 +168,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -179,13 +176,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | yes |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/syntheticbrew-ai/](https://apis.io/providers/syntheticbrew-ai/).
 
